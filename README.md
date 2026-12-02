@@ -13,7 +13,7 @@ M.S. student in Computational Science and Engineering at Harvard University · [
   ICML 2026 · [paper](https://openreview.net/forum?id=xUW3aH4ie3)
 
 - **Phase-wise MLLM Tuning for Multi-framework WebUI Code Generation**<br>
-  **Haoran Ma**\*, Linxiao Li\*, Chenyue Wang, Haochen Sui, Jiechao Gao<br>
+  **Haoran Ma**, Linxiao Li, Chenyue Wang, Haochen Sui, Jiechao Gao<br>
   NeurIPS 2026 · [paper](https://openreview.net/forum?id=v877QpbW7u) · [arXiv](https://arxiv.org/abs/2611.01692)
 
 - **Toward Executable Multi-framework Front-end Code Generation with Self-Correction**<br>
@@ -21,7 +21,7 @@ M.S. student in Computational Science and Engineering at Harvard University · [
   NeurIPS 2026 · [paper](https://openreview.net/forum?id=HRgXvqgzeg)
 
 - **Render Structure Uncertainty for HTML Repair in MLLM-based UI-to-Code Generation**<br>
-  **Haoran Ma**\*, Jiechao Gao\*, Shisong Tang, Bing Han, Jifeng Hu, Hechang Chen<br>
+  **Haoran Ma**, Jiechao Gao, Shisong Tang, Bing Han, Jifeng Hu, Hechang Chen<br>
   NeurIPS 2026 · [paper](https://openreview.net/forum?id=AW3Yb9jstt) · [code](https://github.com/HaoranMa1023/RSU)
 
 - **Solving Every Step Is Not Enough: Milestone Oracles Reveal a Composition Gap in LLM Math Reasoning**<br>
