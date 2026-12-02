@@ -32,16 +32,6 @@ M.S. student in Computational Science and Engineering at Harvard University · [
   Tianyu Wu, Yu Yao, Zhenting Qi, Han Zheng, Chengxi Zhang, Zhuohan Wang, **Haoran Ma**, Zichun Liao, Himabindu Lakkaraju, Ju Li, Yilun Du<br>
   NeurIPS 2026 (Spotlight) · [paper](https://openreview.net/forum?id=QrjZX92zUN)
 
-#### Under review
-
-- **Agent-Driven SAM for Automated Large-Scale Scrap Steel Segmentation and Classification**<br>
-  Hongbin Lin, Yi Gu, **Haoran Ma**, Yaguan Li, Ying Ao, Juangui Xu, Xinpeng Yu, Xu Wang, Yunzhi Chen, Zhenguo Nie<br>
-  IEEE Transactions on Industrial Informatics
-
-- **Uncertainty-Aware Mechanistic Misspecification Correction for Sparse Longitudinal CT-Derived Lung Nodule Trajectory Prediction**<br>
-  Lingfei Kong, **Haoran Ma**<br>
-  Biomedical Signal Processing and Control
-
 ### Competitions
 
 - **ARC Prize 2025** (Kaggle): silver medal, 43rd of 1,455 teams · [code](https://github.com/HaoranMa1023/ARC-2025)
