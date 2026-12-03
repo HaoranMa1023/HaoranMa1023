@@ -18,7 +18,7 @@ M.S. student in Computational Science and Engineering at Harvard University · [
 
 - **Toward Executable Multi-framework Front-end Code Generation with Self-Correction**<br>
   Linxiao Li\*, **Haoran Ma**\*, Chenyue Wang, Jiaye Lin, Haochen Sui, Jiechao Gao<br>
-  NeurIPS 2026 · [paper](https://openreview.net/forum?id=HRgXvqgzeg)
+  NeurIPS 2026 · [paper](https://openreview.net/forum?id=HRgXvqgzeg) · [code](https://github.com/leo-lilinxiao/MESCoder)
 
 - **Render Structure Uncertainty for HTML Repair in MLLM-based UI-to-Code Generation**<br>
   **Haoran Ma**, Jiechao Gao, Shisong Tang, Bing Han, Jifeng Hu, Hechang Chen<br>
@@ -26,11 +26,11 @@ M.S. student in Computational Science and Engineering at Harvard University · [
 
 - **Solving Every Step Is Not Enough: Milestone Oracles Reveal a Composition Gap in LLM Math Reasoning**<br>
   Zhuohan Wang\*, **Haoran Ma**\*, Tianyu Wu\*, Yuanlin Duan, Zichun Liao, Jieming Yu<br>
-  NeurIPS 2026 Evaluations and Datasets Track · [paper](https://openreview.net/forum?id=HMBgtHSMNi)
+  NeurIPS 2026 Evaluations and Datasets Track · [paper](https://openreview.net/forum?id=HMBgtHSMNi) · [code](https://github.com/slark-prime/OracleLadder)
 
 - **D-PACE: Dynamic Position-Aware Cross-Entropy for Parallel Speculative Drafting**<br>
   Tianyu Wu, Yu Yao, Zhenting Qi, Han Zheng, Chengxi Zhang, Zhuohan Wang, **Haoran Ma**, Zichun Liao, Himabindu Lakkaraju, Ju Li, Yilun Du<br>
-  NeurIPS 2026 (Spotlight) · [paper](https://openreview.net/forum?id=QrjZX92zUN)
+  NeurIPS 2026 (Spotlight) · [paper](https://openreview.net/forum?id=QrjZX92zUN) · [code](https://github.com/Lucas-TY/D-PACE)
 
 ### Competitions
 
